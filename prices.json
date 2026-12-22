@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:01:20+00:00",
+  "updated_at": "2026-12-22T16:50:27+00:00",
   "sample": false,
   "products": [
     {
@@ -8,71 +8,67 @@
       "name": "Titleist Pro V1 (dozen)",
       "par": 55,
       "summary": "",
-      "updated": "2026-12-21T19:01:20+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
         {
           "store": "eBay",
-          "price": 31.73,
-          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=catalogid:15737896844393149053,productid:14000660465032313404,headlineOfferDocid:982724869347524397,imageDocid:14077370913342452008,rds:PC_12574421701852519724|PROD_PC_12574421701852519724,gpcid:12574421701852519724,mid:576462898599796132,pvt:hg&hl=en&gl=us&udm=28",
+          "price": 30.0,
+          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=productid:9662449042111214271,headlineOfferDocid:9662449042111214271,imageDocid:5908739758015029050,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSCd4I41cEjG1gtyUPuls-a4_jwRloZDTu__z11KXsKksyJ5iJeluaPVLzDLUgsOmD7HpfzWPLaat6cAdJ-mKIby8Mln5NH9VB3Bu1CfyESrvnGv0Ovn2hG",
-          "rating": 4.3,
-          "reviews": 34
-        },
-        {
-          "store": "Golfballs.com",
-          "price": 52.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=catalogid:14135516628087549830,productid:1135730453026207968,headlineOfferDocid:15223898057703812124,imageDocid:3027358812425021142,rds:PC_3304500413445090568|PROD_PC_3304500413445090568,gpcid:5170345884793131328,mid:576462914126021909,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcScHlsU0mciouXzvQnjMdK0iuDMVw4_CcXwLbdI7t9lF0f92XH8uHBsfd8ZIh9SEuLGZtmWLcAlG6fXmdq9Zpg0af7I57hEBtjoPmrkWwZjJszM-AeS0anI",
-          "rating": 4.8,
-          "reviews": 237
-        },
-        {
-          "store": "4AllPromos.com",
-          "price": 53.2,
-          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=productid:9164360174599061391,headlineOfferDocid:9164360174599061391,imageDocid:130064524893966900,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ2vJH4RvMe_y6psWnV3g_1UKPtN2sVIvchuQXiehuzW_kjPpNlozNQiqs_e8wykEfIRR3Yfbg_67NtjBXwcVmb5y4-SWCaBV26xqqWRJQUJfXppOC0HypvjA",
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkN-66h0MQd7EyLkscxCyt9i67TlXsEgk4TpYWYyWWsRkK2ZZt1xDN6Zj3DuHraxnq2DtHCCDGW5J28lfv4kCiHY4O8Nt6eWvPdXTylz_x",
           "rating": null,
           "reviews": null
         },
         {
-          "store": "Austad's Golf",
-          "price": 57.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=catalogid:18275622134079990900,productid:15442565706603195101,headlineOfferDocid:6051639367833464936,imageDocid:13167009141240689544,rds:PC_3102267783564571597|PROD_PC_3102267783564571597,gpcid:15953377719609702973,mid:576462916492596493,pvt:hg&hl=en&gl=us&udm=28",
+          "store": "Walmart",
+          "price": 39.86,
+          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=productid:16021798991663609155,headlineOfferDocid:16021798991663609155,imageDocid:11070622714496465152,rds:PC_2247284557194289335|PROD_PC_2247284557194289335,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ1jOTMutajWyrb4G19Ltl2sVUY02O6Za_OMHAODRsrd-it9cTcfZI8mado_2P1nVE6oVQ3N2_e3Q_tqouFq17e39bpKuKujgdyvhzuwi3lwdZn5gVd6z6F",
-          "rating": 4.7,
-          "reviews": 1600
-        },
-        {
-          "store": "PGA TOUR Superstore",
-          "price": 62.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=catalogid:230215291702969839,productid:14203480371379458402,headlineOfferDocid:11054351641090644583,imageDocid:4138025436613394939,rds:PC_1873090998743019661|PROD_PC_1873090998743019661,gpcid:1873090998743019661,mid:576462567149340969,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRQshojQXQHmFhlJJA_bo6LPtdLAUAVf6gkS55ff6Ep3itYt7aJA4b4gOBQDwS8yA9mVurAqUAtZpleGvYhiv1sW_FDRJSeUZAV9c7C_r6szIeCaq02TGA_Ag",
-          "rating": 4.7,
-          "reviews": 92
-        },
-        {
-          "store": "Poshmark",
-          "price": 63.0,
-          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=catalogid:11071022306637924790,productid:12187978022055447618,headlineOfferDocid:460298884380529911,imageDocid:18085904367128296520,rds:PC_5508793405152112|PROD_PC_5508793405152112,gpcid:5508793405152112,mid:576462912445086038,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ6trHVFa8f4fq0WN2nW1Rxx4_yjbUi4SWjYy2TEL3gQdGqBBNoEILmSsKs4JaGPNadQuqE-lR3Uju7_i2ROn6F-8pcJR8fNuZreEwE7N_nU0WJWuDYlcvRug",
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRS1p4C800ojmjkf6JgVTkyPFzE_yn-VUS3aOuUZPkqFoZkNEgvMW9RWJdGou5PTZdjpDq-sUQbCk3uPJcJes_ZnZao1Oj_sQgsM7sh5U93lRi-is_SLm9I",
           "rating": 4.6,
-          "reviews": 8
+          "reviews": 1300
+        },
+        {
+          "store": "Golf Ball Country",
+          "price": 49.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=productid:6870887460311762956,headlineOfferDocid:6870887460311762956,imageDocid:16482459206830674864,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": true,
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQVL9XhE-WJ7SWnP1g7EF_Wf7MxO6kszIzO8QrfVWYCH1zbRkCO-styLqetmqkugYmI18qYzaCz2fx5bTdl4oVyPHtZpGRl",
+          "rating": null,
+          "reviews": null
+        },
+        {
+          "store": "eBay - 6guyspawn",
+          "price": 49.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=productid:14327641386645807843,headlineOfferDocid:14327641386645807843,imageDocid:13760122346480877671,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1feqEEiYzuesm7PZkqj_oLcF0QQXg4-1V0oelgQZ4ow0xHiiMpjGmnqtSVggEuIpj5N5uwM3VtUbQEzJZF1dQT-qfKG_HHCKGdN88r6I",
+          "rating": null,
+          "reviews": null
+        },
+        {
+          "store": "Golfballs.com",
+          "price": 52.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=catalogid:7069600944725648507,productid:9493309416979069624,headlineOfferDocid:10108906196094128829,imageDocid:5054165081306242054,rds:PC_1431990943677997642|PROD_PC_1431990943677997642,gpcid:1431990943677997642,mid:576462916825054744,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRkoKLOrBA5JNCOgjQnehZF-Dm0qA4PsvzFVc6Zrb5BOSuQ7L16-Ba8HYk7xp6LCXcr10ooWjX19fEEQx9MlpDFrVGmJlaw",
+          "rating": 4.6,
+          "reviews": 12
+        },
+        {
+          "store": "2nd Swing Golf",
+          "price": 52.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=Titleist Pro V1 golf balls dozen&prds=catalogid:695988877684442154,productid:17632068386259083456,headlineOfferDocid:13088245031803072104,imageDocid:13707908643303251152,rds:PC_9689269214100613107|PROD_PC_9689269214100613107,gpcid:11520780256995222526,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQhc-pCllSaU8c8SpJTzhhLXu4cPjmzz-Mq4y-pwhmodEt9eylxeswGHix4crAMVY_HQ2-hJw2J38uwOCVWG7ybk9DDoLS3L3wDRqyIc4Wj6z8UQhLkjRGr",
+          "rating": 4.5,
+          "reviews": 1900
         }
       ],
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSCd4I41cEjG1gtyUPuls-a4_jwRloZDTu__z11KXsKksyJ5iJeluaPVLzDLUgsOmD7HpfzWPLaat6cAdJ-mKIby8Mln5NH9VB3Bu1CfyESrvnGv0Ovn2hG",
-      "rating": 4.7,
-      "reviews": 1971,
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTkN-66h0MQd7EyLkscxCyt9i67TlXsEgk4TpYWYyWWsRkK2ZZt1xDN6Zj3DuHraxnq2DtHCCDGW5J28lfv4kCiHY4O8Nt6eWvPdXTylz_x",
+      "rating": 4.5,
+      "reviews": 3212,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 39.99
-        },
         {
           "d": "2026-11-23",
           "p": 52.99
@@ -176,6 +172,10 @@
         {
           "d": "2026-12-21",
           "p": 31.73
+        },
+        {
+          "d": "2026-12-22",
+          "p": 30.0
         }
       ]
     },
@@ -185,32 +185,32 @@
       "name": "Callaway Chrome Soft (dozen)",
       "par": 50,
       "summary": "",
-      "updated": "2026-12-21T19:01:20+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
-        {
-          "store": "Rock Bottom Golf",
-          "price": 28.04,
-          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:17948966152736114890,productid:12020959517280715264,headlineOfferDocid:578690478966625400,imageDocid:4389882702561185004,gpcid:15314122154212152457,mid:576462820077639326,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT9ZYn6iA82a84c7ZsUQogcMlIvigv6SZyI5i5f5MVhi_FeQnE56qmzJWk-5Esuyuxl4UYJYQ80TUICsRVBKP_M3ms4gU4w2ihiFdbZYeT1kYUz5Q5ruhA8QQ",
-          "rating": null,
-          "reviews": null
-        },
         {
           "store": "Golfballs.com",
           "price": 29.99,
           "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:17336220406881482574,productid:13141040350867418786,headlineOfferDocid:9488442027827899525,imageDocid:17173378597695081588,gpcid:6603578319305536885,mid:576462870023601705,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS8CsyLF7JMlO2kbWauX7rrueOTar4DFM1uITO8VmvEkH01S6q5X4W0ny2WFjk3mk0HJr96xrz5Dkx4arl4o9ZYIX_USggBT4fUWfweIpyfRNNIkigVTMwuhw",
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQHikxh_ulU_S1v9nz-o4SST5BhNnRU3WMXq2-jx-LBDq7i5gHpUyH5hA0FMpfBRIw0dAD88OkvZChokQXSZ36DvASRWEaWng",
           "rating": null,
           "reviews": null
         },
         {
-          "store": "eBay - super_deals40",
-          "price": 39.96,
-          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:4410262757915224906,productid:13091867647692357652,headlineOfferDocid:13201919125953997575,imageDocid:11923719285353788413,gpcid:8342624667569772118,mid:576462581651652012,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": true,
-          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRxLCccjMBG-KJNOl2tR9XSBf9QE1y0qYLS82a8IeB_nriwtDo_v-BA3j64DjUTemUx9-a3t8oSijanPvrVFu8W5wO5efE4oant8BhpJyfEmXDEQcV-uuM6Vg",
+          "store": "Walmart - Rock Bottom Golf",
+          "price": 32.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:17948966152736114890,productid:12020959517280715264,headlineOfferDocid:3537193917567122440,imageDocid:16427266229572039757,gpcid:15314122154212152457,mid:576462820077639326,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRK3jBNsYWMN2GKVd1wd9XG6_93P7DDaVLByRdNLIBKcBnZVBNsCDt6-1nnsc1BDCLdK8hesDsQ8ANqiN0eu9GLBM4N8pgIjQxb2y5PBE5-rvJWCAeCcgZg",
+          "rating": null,
+          "reviews": null
+        },
+        {
+          "store": "Everything Promo",
+          "price": 42.9,
+          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:18400256313684709584,productid:10569125052908235985,headlineOfferDocid:9337441173292227097,imageDocid:6329996521658974907,gpcid:3078075563112195418,mid:576462826156613234,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTmYjWchAaTjoII2n4mrABuSH_NXsxNIKxjBdsNIe0BnjOcxmkPF6yD6C7teLd65opP_k6lhUqiVXnFadV9htuKoGxC8q8GhA",
           "rating": null,
           "reviews": null
         },
@@ -218,38 +218,34 @@
           "store": "Target",
           "price": 44.99,
           "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:17420725394091846505,productid:14370303560336414643,headlineOfferDocid:13647620044138552547,imageDocid:12097615250609783431,rds:PC_6281787567939732712|PROD_PC_6281787567939732712,gpcid:6281787567939732712,mid:576462885353689587,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRg_Qck_ibZNj3zEPAbkljR8qnQL7BTP36A4JXh0Xrs8B_G7d2PMCl8j3S7lkLz1XgK4cm0GRPqDA8Dqtgyy5iqLXT-mFVI",
+          "rating": 4.7,
+          "reviews": 456
+        },
+        {
+          "store": "DICK'S Sporting Goods",
+          "price": 50.0,
+          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:10427436607997764278,productid:4292845927949192430,headlineOfferDocid:9052817232541981006,imageDocid:9005439417608258492,rds:PC_5976480457952204770|PROD_PC_5976480457952204770,gpcid:5976480457952204770,mid:576462876916455484,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcReYJEd9cw0FaPVdT1jrjd6uP3COmVcYssEic4BUnP0BBwDal6pDsTk2RgmbOrvssfO0OH50TFeIXEH-pSn4eb_uE00opp7Q2k2ynYinRM",
+          "rating": 4.8,
+          "reviews": 39
+        },
+        {
+          "store": "eBay - trivet",
+          "price": 87.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:14387064760161856572,productid:14741676840982296840,headlineOfferDocid:13836065211916302204,imageDocid:12834694246737851296,rds:PC_8287329684567268768|PROD_PC_8287329684567268768,gpcid:8287329684567268768,mid:576462888236763548,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSvkW_04y8ugi5ODGouv3RTv6g5gGHDD6ltrOK8Vk1GPGlckRMmvBYx5M0Evx_HXUDnLUdYm3c19y_8ZsBB6EfC-5scfofw_0Iudmf_cfqXlANSbBtfay1y",
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTf1RX89D4US4eK4FxRToG6HZiYZH47erqsTcfbH3X4IAoucmAuQw2FwCeGBlecIg59emVU7Wk8rUayTkUaCjr4x3UW4CsslvZQFVmLPQIr_z316TpRwalYvw",
           "rating": 4.8,
-          "reviews": 435
-        },
-        {
-          "store": "rfcproshop.com",
-          "price": 56.0,
-          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:14387064760161856572,productid:14741676840982296840,headlineOfferDocid:9180437886145619937,imageDocid:4032629659527485716,rds:PC_8287329684567268768|PROD_PC_8287329684567268768,gpcid:8287329684567268768,mid:576462888236763548,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSMQUPTIvrvJHQfv7eem7CQSHtTLa429ZCw4wHtGn-JhYI3t4U0OpuI7NcFD69iHfN_e9K_dEMfBeyCjwmwIktiN_scTZ6itwOIqzUhSqhqLZXEagNn_n0nTA",
-          "rating": 4.8,
-          "reviews": 44
-        },
-        {
-          "store": "American University Campus Store",
-          "price": 82.0,
-          "link": "https://www.google.com/search?ibp=oshop&q=Callaway Chrome Soft golf balls dozen&prds=catalogid:15194008629566704475,productid:4310485857358646744,headlineOfferDocid:3334362085961475174,imageDocid:9100013670243112573,rds:PC_1765966999841982260|PROD_PC_1765966999841982260,gpcid:2107377744009340968,mid:576462917934889012,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQcE3ieGB2VCz7sRj-mgf-2PeNEQoC46Tbtd9vHykIcSwFrjpImv9pCxc6EitqwJN_KxGXM0gJFlPAYd5CHbAyt29rd5ooK9AU12fwmdkO5IGUBMZ4pvzp0",
-          "rating": 4.9,
-          "reviews": 151
+          "reviews": 42
         }
       ],
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT9ZYn6iA82a84c7ZsUQogcMlIvigv6SZyI5i5f5MVhi_FeQnE56qmzJWk-5Esuyuxl4UYJYQ80TUICsRVBKP_M3ms4gU4w2ihiFdbZYeT1kYUz5Q5ruhA8QQ",
-      "rating": 4.8,
-      "reviews": 630,
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQHikxh_ulU_S1v9nz-o4SST5BhNnRU3WMXq2-jx-LBDq7i5gHpUyH5hA0FMpfBRIw0dAD88OkvZChokQXSZ36DvASRWEaWng",
+      "rating": 4.7,
+      "reviews": 537,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 28.0
-        },
         {
           "d": "2026-11-23",
           "p": 29.99
@@ -341,6 +337,10 @@
         {
           "d": "2026-12-21",
           "p": 28.04
+        },
+        {
+          "d": "2026-12-22",
+          "p": 29.99
         }
       ]
     },
@@ -350,14 +350,14 @@
       "name": "Srixon Q-Star Tour (dozen)",
       "par": 40,
       "summary": "",
-      "updated": "2026-12-21T19:01:20+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
         {
           "store": "Everything Promo",
           "price": 27.58,
           "link": "https://www.google.com/search?ibp=oshop&q=Srixon Q-Star Tour golf balls dozen&prds=catalogid:4517441329884726761,productid:13405184949885834080,headlineOfferDocid:11249453927758534636,imageDocid:13043975479531588116,rds:PC_385599042463301727|PROD_PC_385599042463301727,gpcid:385599042463301727,mid:576462919431553989,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQfqcARD_rPVqStVaHkWrZ63FLKSd1LeZ4CjMb4dh6-5ZKv-cq1Uju_JxEAMMwDtfD6oFM9ivc6ZGJJvdrnNO1g3AtJgMLvVkvj7e8prjeFiQYEBj42Si2dgA",
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS2N4RR-QTZBrJiuesziXxMIBxqQ5EANErlJ4slzNlalk_XyDm28iio3CtwXknGet5N-AOmyCsjraa84hNsvk79zDubKTygrA",
           "rating": 4.9,
           "reviews": 19
         },
@@ -366,7 +366,7 @@
           "price": 29.99,
           "link": "https://www.google.com/search?ibp=oshop&q=Srixon Q-Star Tour golf balls dozen&prds=catalogid:6350091206502576942,productid:809544539280043813,headlineOfferDocid:5739857948267826483,imageDocid:10313894887465325204,rds:PC_4479661538727473716|PROD_PC_4479661538727473716,gpcid:4479661538727473716,mid:576462882724723094,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRccJJiixY1DxWJubc-vf72RV6sWNixpd0bhpyc5OHo0A_M2WtwU8fLBzBL4qPJs7Je3IxZx_2Ci6WyqVZSOaOv4njRkGP7kXEVdmJB3wBWM5n0jCFDqv2KPA",
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTFujJ_rpqnc8KUyhkAqHtFUPUX2byljNQ5lGz88HdbJeEicJbE8WEwHQf0-5QudKmYpkRxkYUL4BogMPgxlO_-PZ6oIvEfYuFjHrVyxGPzlgKpHTNfxtRzFQ",
           "rating": 4.6,
           "reviews": 100
         },
@@ -375,16 +375,16 @@
           "price": 30.41,
           "link": "https://www.google.com/search?ibp=oshop&q=Srixon Q-Star Tour golf balls dozen&prds=productid:5943852242369418587,headlineOfferDocid:5943852242369418587,imageDocid:12268573317096536609,rds:PC_11328596067182021126|PROD_PC_11328596067182021126,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRuS5Z3vMknm7W3gF_gy8sLVl0FUVKYSdNrbOwPDnzNj_KLwCGnmbu9kzEF3pF5DQsE2aaO_3sE8kxYcmoLJSEzSuuohrWJu6dQa757LCDcUb3rxjdkXgpB",
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSx-nLrGFwOYNgos9oSpMlsWSV3semAlfxOHpExGcFkydn0oRX2N6-oas8_0PzfJiRRVa6MxoGSzzTssg-uU_woVobakrVM5fBW1iU5lJ078cNGT59WOjfj",
           "rating": 4.6,
-          "reviews": 111
+          "reviews": 114
         },
         {
           "store": "AlpineShopVT.com",
           "price": 34.99,
           "link": "https://www.google.com/search?ibp=oshop&q=Srixon Q-Star Tour golf balls dozen&prds=productid:18113631592598598912,headlineOfferDocid:18113631592598598912,imageDocid:15138902601175741905,rds:PC_4905785348952996174|PROD_PC_4905785348952996174,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTJ_bDPPL-1Dv8Sn-pw8UsaWcM2NMjlPzS32xucNOA0ztiEaWJL4y6PdsEpxJ-ANbkBI8yTUgQeiqBfNkBtbxks9_tFgiq6nqtUQbY0wXCerTehZ7RcwJf2",
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRrM1FBP0SK3sajsg8X-hO3Izw4P_zn7kvnFE3UC0Fy0cgZ5_aU7Y-EurOnM0LlVcRAZjFbySdmSe0tjNpOef4K6xuSBGQXM4j_PIvqk9jAWojPqzX-IGyL",
           "rating": 4.8,
           "reviews": 726
         },
@@ -402,19 +402,15 @@
           "price": 39.99,
           "link": "https://www.google.com/search?ibp=oshop&q=Srixon Q-Star Tour golf balls dozen&prds=catalogid:4484979137890878048,productid:12517154371096447919,headlineOfferDocid:2910318641152761215,imageDocid:9951156660689183568,rds:PC_8206257155408670203|PROD_PC_8206257155408670203,gpcid:8206257155408670203,mid:576462581339760928,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSkPwDXnASSzMigS7hCJAPnTN1cJ5TAjJd0uCuy_Xb2dE51TG7iqj-PbAdsP09ueATbN8Rg766SzrpNMelojXM8LKZqmpzkqS6IZ-wlAslm",
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR_wy9E_oYQ7CUtlBAvorYRQG6YVdpyqJc_6_2OnnphcbTqfLvhm2hfMGJcqBTzz1rGhjoL8asqw844Hq65TV1W7EC6nHFNPgLGLgtQ7o1-",
           "rating": 4.8,
-          "reviews": 194
+          "reviews": 199
         }
       ],
-      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQfqcARD_rPVqStVaHkWrZ63FLKSd1LeZ4CjMb4dh6-5ZKv-cq1Uju_JxEAMMwDtfD6oFM9ivc6ZGJJvdrnNO1g3AtJgMLvVkvj7e8prjeFiQYEBj42Si2dgA",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS2N4RR-QTZBrJiuesziXxMIBxqQ5EANErlJ4slzNlalk_XyDm28iio3CtwXknGet5N-AOmyCsjraa84hNsvk79zDubKTygrA",
       "rating": 4.8,
-      "reviews": 1151,
+      "reviews": 1159,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 33.52
-        },
         {
           "d": "2026-11-24",
           "p": 22.45
@@ -494,6 +490,10 @@
         {
           "d": "2026-12-21",
           "p": 27.58
+        },
+        {
+          "d": "2026-12-22",
+          "p": 27.58
         }
       ]
     },
@@ -503,14 +503,23 @@
       "name": "TaylorMade Qi10 Driver",
       "par": 599,
       "summary": "",
-      "updated": "2026-12-21T19:01:20+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
+        {
+          "store": "Walmart - GlobalGolf",
+          "price": 253.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=catalogid:17779222942088860881,productid:16734989011669833582,headlineOfferDocid:18011318952922391627,imageDocid:18162752113516072382,rds:PC_16890756795134321231|PROD_PC_16890756795134321231,gpcid:16890756795134321231,mid:576462887977736232,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": true,
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRY7ncatcQRr9DMaZbqp5mA8kbq1ejVpo4nNI1mbOLMHvrMy_bWv62UDIbrMQZY_ZyPs5bQjkbCY556EPJYKkVS9rIL84fDXA6L7bFn42xY1i_Jf9gVMJoX3g",
+          "rating": 4.8,
+          "reviews": 1100
+        },
         {
           "store": "eBay",
           "price": 265.0,
           "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=productid:4976348708377313685,headlineOfferDocid:4976348708377313685,imageDocid:15879295458545307603,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTzflZLTheo-ieTfLCwdzfMq2S91QhHpZYQIXy_Kk5VC4XllXyB1oZcbGph5JEMiAc0S4LIZ5A-J0Duhsed4yTWqEPKBtxXeQdogRpeMABgJZWMfGN_lkB1",
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRl7unPFQJ1GIQEi6brNu6U_CcENWKuAhVqpSx6_eJ4gwnLAK9IMDQ4d72YPuwPsBoodhj0fjP2gw4OCjF0f0G2HfDYZnV4sruc2xrE7VtaRKFtiZKe5FkU",
           "rating": null,
           "reviews": null
         },
@@ -519,16 +528,7 @@
           "price": 279.0,
           "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=catalogid:17536407963838409933,productid:4780788811747854127,headlineOfferDocid:9638591175808301070,imageDocid:887352117332200776,rds:PC_13520165569194472409|PROD_PC_13520165569194472409,gpcid:13520165569194472409,mid:576462575664979126,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR9m3R73G8HREzHlgxbchfQZ4ZQw9O0pZbGAwpt7W0ulvceSe1aRKBHaeSAAeYTVeA04zz0a-J0QflfyiXX_MV4Tctx-OhKJIRa8bIO3y1kADA6yba92EO89A",
-          "rating": 4.7,
-          "reviews": 1300
-        },
-        {
-          "store": "fairwayfindsusa.com",
-          "price": 289.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=productid:6237297677470107984,headlineOfferDocid:6237297677470107984,imageDocid:430488492924203972,rds:PC_13520165569194472409|PROD_PC_13520165569194472409,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQsNicsoKwlgcCXlPwLp0Jl1ESnnqT2Km59VSxSDN6YZTffJLPK-a56hd8XI7yH4NeoZhK5HBuoQPEJgWEqFIHIz_UN596xB6vsbxKteFc",
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ9JO7CkHGs909_hV2OZT3RIZ1ZKuSRjZYWCFIZI0WB3nDEZTn6ZDCQpRBqCzWvGXvDil3JtfkGZXMHjMsEWnUXeKpzAWjKblciAnGM4d7jcT631hD1e481iw",
           "rating": 4.7,
           "reviews": 1300
         },
@@ -537,7 +537,7 @@
           "price": 295.99,
           "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=productid:9153918037668888074,headlineOfferDocid:9153918037668888074,imageDocid:15595961400107074499,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQBOFZeIPb9O3nDEf2u7CDRCOqkFDl4YZsveGUEPNbjSnrp-6JOEeO5uJebsJ1he9ny21YPbOBqm4PCva6ItclBCmAxOnA58VxEOML0978",
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS-j25Emmwq_Y3giERFpjH01ZtRaMniht4cO5nrEQnY39G-lDyLjgmURQelt-UJS51l7IehPEZGxFdKMjTbH3Eb14OFYO6htvvhRF4rqeY",
           "rating": null,
           "reviews": null
         },
@@ -546,28 +546,24 @@
           "price": 296.0,
           "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=productid:6880171619676730938,headlineOfferDocid:6880171619676730938,imageDocid:15595961400107074499,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQBOFZeIPb9O3nDEf2u7CDRCOqkFDl4YZsveGUEPNbjSnrp-6JOEeO5uJebsJ1he9ny21YPbOBqm4PCva6ItclBCmAxOnA58VxEOML0978",
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS-j25Emmwq_Y3giERFpjH01ZtRaMniht4cO5nrEQnY39G-lDyLjgmURQelt-UJS51l7IehPEZGxFdKMjTbH3Eb14OFYO6htvvhRF4rqeY",
           "rating": null,
           "reviews": null
         },
         {
           "store": "Peach Frog",
           "price": 300.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=catalogid:9258339697149970558,productid:18211791412825795274,headlineOfferDocid:17178751749625702081,imageDocid:18162752113516072382,rds:PC_16890756795134321231|PROD_PC_16890756795134321231,gpcid:16890756795134321231,mid:576462887977736232,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=TaylorMade Qi10 driver&prds=catalogid:17779222942088860881,productid:16734989011669833582,headlineOfferDocid:9118256472145527064,imageDocid:18162752113516072382,rds:PC_16890756795134321231|PROD_PC_16890756795134321231,gpcid:16890756795134321231,mid:576462887977736232,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQFypZpGafvzgVD7l74emIlZscfbs3-MFUkcU-OviLzq3Eha25LUR9alODxbBqkPooKgarYDV-WwMXhFGxPc9qxEDrn7mtZcg",
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRY7ncatcQRr9DMaZbqp5mA8kbq1ejVpo4nNI1mbOLMHvrMy_bWv62UDIbrMQZY_ZyPs5bQjkbCY556EPJYKkVS9rIL84fDXA6L7bFn42xY1i_Jf9gVMJoX3g",
           "rating": 4.8,
           "reviews": 1100
         }
       ],
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTzflZLTheo-ieTfLCwdzfMq2S91QhHpZYQIXy_Kk5VC4XllXyB1oZcbGph5JEMiAc0S4LIZ5A-J0Duhsed4yTWqEPKBtxXeQdogRpeMABgJZWMfGN_lkB1",
-      "rating": 4.7,
-      "reviews": 3700,
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRY7ncatcQRr9DMaZbqp5mA8kbq1ejVpo4nNI1mbOLMHvrMy_bWv62UDIbrMQZY_ZyPs5bQjkbCY556EPJYKkVS9rIL84fDXA6L7bFn42xY1i_Jf9gVMJoX3g",
+      "rating": 4.8,
+      "reviews": 3500,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 250.4
-        },
         {
           "d": "2026-11-23",
           "p": 255.0
@@ -647,6 +643,10 @@
         {
           "d": "2026-12-21",
           "p": 265.0
+        },
+        {
+          "d": "2026-12-22",
+          "p": 253.99
         }
       ]
     },
@@ -656,7 +656,7 @@
       "name": "Cleveland RTX 6 Zipcore Wedge",
       "par": 169,
       "summary": "",
-      "updated": "2026-12-21T19:01:20+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
         {
           "store": "Walmart - Seller",
@@ -672,55 +672,51 @@
           "price": 110.0,
           "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=productid:6400151959147758695,headlineOfferDocid:6400151959147758695,imageDocid:12689993198290380174,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRko2sz_xPDDLIBepj3f8SK6NvaxfePqbjnumMUrmDBHMVqdVwdA212-zkyBUbRawiVa0J9n71AieVEdRHXEG9g_YJurh_uYJXHzmxdAj0oN0Om3g0_arZUV4U",
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSdLwko2QfoPuVZdAFyTZd-yBKVXg6HFoJzjWxFvapRU5tgLgmrDUma8WP44YUF2FRBPTR7bIgMTt86zHDCsuTPPvlyinpTYYqDZnPdtzQThc-qAaAvUZ30muw",
           "rating": null,
           "reviews": null
         },
         {
           "store": "Wide World of Golf",
           "price": 119.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=productid:3827779829682266973,headlineOfferDocid:3827779829682266973,imageDocid:9377789473288843623,rds:PC_8643416292593508056|PROD_PC_8643416292593508056,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=productid:3827779829682266973,headlineOfferDocid:3827779829682266973,imageDocid:9377789473288843623,rds:PC_16972422095077789929|PROD_PC_16972422095077789929,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSm7tQPyyPXBgfMfL6khsPN51NEgU3x3xZaMkzBYhOMvmO4LkHAEm-N7Kz07aBwWVrQfqDcAgStoC_guIFsmHlD6dHu9K18Oostq3c7Ig6w_18h3uGt30Tvug",
-          "rating": 4.9,
-          "reviews": 664
-        },
-        {
-          "store": "Cleveland Golf",
-          "price": 129.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=catalogid:2266593893862602954,productid:16499023699551082723,headlineOfferDocid:10249659645963079325,imageDocid:16747814029208119459,rds:PC_8643416292593508056|PROD_PC_8643416292593508056,gpcid:16972422095077789929,mid:576462581720769895,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTOlimHcBdJuQt6gB3r9m6kmH93QFql9BCk8BWi4MgSuJ_4cUVzNig5Qe1FrVBPMTMHVk6yoCmhkEDtB7DsWEeRny7J5SmOR59wvAVMU3b4xMNipACzNXbQQQ",
-          "rating": 4.9,
-          "reviews": 664
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSFaB53QkITwq-TQY4ih71XgqBf38F6qjh1Qk6e6y5TuUbiFTdvY3n53KoWWvLOpX9255S54D32Cu3Ljug9mR-Lty8jotgGAk5f2Y0vCldvMzYcYDoSXPRTiQ",
+          "rating": 4.8,
+          "reviews": 683
         },
         {
           "store": "DICK'S Sporting Goods",
           "price": 129.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=catalogid:2266593893862602954,productid:16499023699551082723,headlineOfferDocid:10548229563755633558,imageDocid:16747814029208119459,rds:PC_8643416292593508056|PROD_PC_8643416292593508056,gpcid:16972422095077789929,mid:576462581720769895,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=catalogid:2340355626444291354,productid:14411726121639591850,headlineOfferDocid:10548229563755633558,imageDocid:12885815786844907786,rds:PC_16972422095077789929|PROD_PC_16972422095077789929,gpcid:16972422095077789929,mid:576462581720769895,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTOlimHcBdJuQt6gB3r9m6kmH93QFql9BCk8BWi4MgSuJ_4cUVzNig5Qe1FrVBPMTMHVk6yoCmhkEDtB7DsWEeRny7J5SmOR59wvAVMU3b4xMNipACzNXbQQQ",
-          "rating": 4.9,
-          "reviews": 664
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTwJ9Qi0NNjQeIf901PNP1MDqi3JXlOO9PnFwnTr6YVUiHtK5-Qzv23OmN0yiOJQZWw3dfFdtir-5UurDZjZEzpQckKbGlCYQIo4Ia_Gfk",
+          "rating": 4.8,
+          "reviews": 683
         },
         {
-          "store": "Club Partner",
+          "store": "Carls Golfland",
           "price": 129.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=productid:318065266643503785,headlineOfferDocid:318065266643503785,imageDocid:13445907391101777387,rds:PC_8643416292593508056|PROD_PC_8643416292593508056,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=catalogid:2340355626444291354,productid:14411726121639591850,headlineOfferDocid:12544084167517794093,imageDocid:12885815786844907786,rds:PC_16972422095077789929|PROD_PC_16972422095077789929,gpcid:16972422095077789929,mid:576462581720769895,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTmKSNaQYEmIHBiEno0I3yaQ2z4ffw8dFnjeTCrIjirQfC4Ztk0xUiV-stJQeVYmLtVK61gTFJ0O4LIpMHhL6azLfWHg0rpxAujiC5GD-8",
-          "rating": 4.9,
-          "reviews": 664
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTwJ9Qi0NNjQeIf901PNP1MDqi3JXlOO9PnFwnTr6YVUiHtK5-Qzv23OmN0yiOJQZWw3dfFdtir-5UurDZjZEzpQckKbGlCYQIo4Ia_Gfk",
+          "rating": 4.8,
+          "reviews": 683
+        },
+        {
+          "store": "Wagner\u2019s Golf",
+          "price": 129.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=Cleveland RTX 6 Zipcore wedge&prds=productid:18160926349494428458,headlineOfferDocid:18160926349494428458,imageDocid:919594370080436982,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": true,
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTDkHhAzUyYRE99mvkAUhx0LY-JS7dJFSvdPfLbZDapTod7H8pPzhTSAx2aLMDy5Zl7RBlh3wSx9hnU3qEr1n5YTcITUp5mpCOq5DbZAsN6wt0D35WiLlPWcQ",
+          "rating": null,
+          "reviews": null
         }
       ],
       "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSKfHGRsVPQ33PfVUWA3txeovN5NCR_syZalHo_oTWbDBJkURr_MytZcNbcnnOMgMA6lFeHU699hcGMRDNApQY7Td1uBJ3A",
-      "rating": 4.9,
-      "reviews": 2656,
+      "rating": 4.8,
+      "reviews": 2049,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 103.99
-        },
         {
           "d": "2026-11-23",
           "p": 129.99
@@ -800,6 +796,10 @@
         {
           "d": "2026-12-21",
           "p": 104.99
+        },
+        {
+          "d": "2026-12-22",
+          "p": 104.99
         }
       ]
     },
@@ -809,52 +809,52 @@
       "name": "Bushnell Pro X3 Rangefinder",
       "par": 600,
       "summary": "",
-      "updated": "2026-12-21T19:01:20+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
         {
           "store": "eBay",
           "price": 330.0,
           "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=productid:15336780739498558570,headlineOfferDocid:15336780739498558570,imageDocid:7689174390223207750,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS14JzADreN2IozjqQjLRmopC65xmPZr7TzK-3Yyyph-zH4-ThWv2EASHvnOFHvTuvHTGnVYhTshgKiyDgGNUQ_7hqF0j6SjAsKR85Jf_HG",
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSRqL-4kfitRjKO_WEiVyZKbFAmj9TSQezLiIpVuX7j-xGzNLdPdjXkWyCia9s8MTaVAPT4oUmNQ6vEfhz9X0TUPpG9cYFbPuTh_nd6qgMk",
           "rating": null,
           "reviews": null
         },
         {
           "store": "eBay - graybey",
           "price": 399.75,
-          "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=productid:15223734036060928984,headlineOfferDocid:15223734036060928984,imageDocid:16878906677833784160,rds:PC_896146803254157854|PROD_PC_896146803254157854,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=productid:15223734036060928984,headlineOfferDocid:15223734036060928984,imageDocid:16878906677833784160,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ8iThrXv21JlLXLWlFIVYFuU42wghKeVbX3RaiP-lEvK7dwb2D4VeFCtMcxGkCWqR0YR4hi_nHQQrvPNqfTqUzzO_amhm0GqFxtlyqx4S1",
-          "rating": 4.5,
-          "reviews": 31
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTZg10pFcLjMG-3BpnIwdBQgVh5BbL8y9XKkVzCuARJ7PhQFEte6HZjyv_W_ehdTXRtGoew3EmXn3jgmhE7M_jf7bloIvlapx795IfDKlCJ",
+          "rating": null,
+          "reviews": null
         },
         {
           "store": "Peach Frog",
           "price": 449.99,
           "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=catalogid:13323387907991822941,productid:3291238036978004457,headlineOfferDocid:13985048836900085693,imageDocid:14672643988410960010,gpcid:15067565407020615962,mid:576462563302582855,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRhwxibwgaVkSChdxCi_YS0qnL-sQxY2NEahGrdhgLKCclzs96PCqFEtmgmBCjQKZ6eNEckfDBeQ7UKPJd9M-Kh3NRHzHrnoBWn84FJCYaKC90VSC0kVu0T",
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRfSNmlU4xVPQcLLzpUnPB8z125Fj6IXn9zaOcTkbkLqNhUUCUGbSbhR1BwdDDNMV693yd5gfXa2kBxEykD2QWe7IqMO05n",
           "rating": null,
           "reviews": null
         },
         {
           "store": "bushnellgolfeurope.com",
-          "price": 480.38,
-          "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=productid:1396318292606604776,headlineOfferDocid:1396318292606604776,imageDocid:1573806241369825237,rds:PC_5920501694966156741|PROD_PC_5920501694966156741,pvt:hg&hl=en&gl=us&udm=28",
+          "price": 480.69,
+          "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=productid:1396318292606604776,headlineOfferDocid:1396318292606604776,imageDocid:1573806241369825237,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTrZJptjvhSXo7aSYy3a2Aifho584Iwk0LDianys30jSoGAuH418VAQbREyYsdK7KXsu65_Ut6WkOKkKRwuYF5hWciV_o-pJBmjqGLMrvi-wErMC2PP_0L1nw",
-          "rating": 4.0,
-          "reviews": 424
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT14n6wfJk-32Lqdf_yeQv1YB0o8vu3jLqwwIfwR0RnU9mGtz3WVjGVDTdHQRsYUEoor6HThbclm1sn_GTlYcJ_387IPwQXyxWIJWEk6LKwca7AEx4dwq0m2w",
+          "rating": null,
+          "reviews": null
         },
         {
-          "store": "eBay - wideworldofgolf",
+          "store": "Worldwide Golf Shops",
           "price": 499.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=catalogid:17693669730533934010,productid:7971565978088057808,headlineOfferDocid:3657827807994359233,imageDocid:13294418710897688767,rds:PC_5920501694966156741|PROD_PC_5920501694966156741,gpcid:5920501694966156741,mid:576462777187143538,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSC6EISaS2_a6lEH1QGh1pnFqTbHjIC2VA__Rw69V6giPCGVvyowszGmys04Jzk18fcfkzUMdkt4DtgoXOmd0DCSU61zM-xLzR-Eb8czEqPei9lpajScotKaQ",
-          "rating": 4.0,
-          "reviews": 424
+          "link": "https://www.google.com/search?ibp=oshop&q=Bushnell Pro X3 rangefinder&prds=catalogid:17693669730533934010,productid:7971565978088057808,headlineOfferDocid:15981055508441255904,imageDocid:13294418710897688767,rds:PC_5920501694966156741|PROD_PC_5920501694966156741,gpcid:5920501694966156741,mid:576462777187143538,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ-3BoS46rRdeWmb54dsL36XpXFrWRA0HCIYae4HuZ-LSKR_2Xxk3LV96M1Q2_zcu2VTzTIm11TcsAQDmYICbr6RSK5fTi6",
+          "rating": 3.9,
+          "reviews": 285
         },
         {
           "store": "Morton Golf Sales",
@@ -866,14 +866,10 @@
           "reviews": null
         }
       ],
-      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS14JzADreN2IozjqQjLRmopC65xmPZr7TzK-3Yyyph-zH4-ThWv2EASHvnOFHvTuvHTGnVYhTshgKiyDgGNUQ_7hqF0j6SjAsKR85Jf_HG",
-      "rating": 4.0,
-      "reviews": 879,
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSRqL-4kfitRjKO_WEiVyZKbFAmj9TSQezLiIpVuX7j-xGzNLdPdjXkWyCia9s8MTaVAPT4oUmNQ6vEfhz9X0TUPpG9cYFbPuTh_nd6qgMk",
+      "rating": 3.9,
+      "reviews": 285,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 463.0
-        },
         {
           "d": "2026-11-23",
           "p": 349.0
@@ -945,6 +941,10 @@
         {
           "d": "2026-12-21",
           "p": 330.0
+        },
+        {
+          "d": "2026-12-22",
+          "p": 330.0
         }
       ]
     },
@@ -954,66 +954,66 @@
       "name": "Ping Hoofer Stand Bag",
       "par": 240,
       "summary": "",
-      "updated": "2026-12-20T15:15:52+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
         {
           "store": "2nd Swing Golf",
           "price": 109.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=catalogid:14611886032134030808,productid:17990521450340170425,headlineOfferDocid:16161454221975268072,imageDocid:5602587894499609461,rds:PC_18152472055139969380|PROD_PC_18152472055139969380,gpcid:18152472055139969380,mid:576462581481515413,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=catalogid:14611886032134030808,productid:17990521450340170425,headlineOfferDocid:16161454221975268072,imageDocid:5602587894499609461,rds:PC_18152472055139969380|PROD_PC_18152472055139969380,gpcid:2358111482411086271,mid:576462581481515413,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQEm5y7dmQpJvA7F2T1GPJTmNZTyPUfDY9ErNLeEzDagm4vsYDtO0DQMff0P_Tz3Gl1VMsSBDangGYqfylAtM8cYoTQWoi_xaSubRY13do4WjmQW0GOsEuS",
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRIw6L7HR2hn90Y7JKVDCNmgMoihJRAvKT78Cyqu0FrJh7uR0k9-vOgAbL-s-hUqPiTtgOwcXm9YNA9vRt6gfgALDIQI9EWsyLef-tm9WdSk0g3wFxR_40Q",
           "rating": 4.0,
           "reviews": 1
         },
         {
           "store": "Just Say Golf",
           "price": 149.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=productid:2707565661082905564,headlineOfferDocid:2707565661082905564,imageDocid:11315261215300304472,rds:PC_6087696693166138021|PROD_PC_6087696693166138021,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=productid:2707565661082905564,headlineOfferDocid:2707565661082905564,imageDocid:11315261215300304472,rds:PC_9331369770244059025|PROD_PC_9331369770244059025,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQJWr--lhTH91ZKPRGWujhU9cqknGChZiDhPiB3Ei-8x0QAkEvyJ4DupRmRIEod6Wtj1x3cro2UpwZqxolZmkzy7mf3eevBAtGGarc4W0A9GPQ-ziEmEtLiXA",
-          "rating": 4.7,
-          "reviews": 110
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQffqmEDpT84ylgzufqD8WwDdeVvkMPp_Q5mtUOOhXgEtm8pILjV9u2otddkTDd2jSn7HRdM1DEXkG09UQ3MNnRAXzOcLtt0CnQP0HUray5mTcH8qT5ozxEsA",
+          "rating": 5.0,
+          "reviews": 4
         },
         {
           "store": "GolfDiscount.com",
-          "price": 179.95,
-          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=productid:5449451329451389756,headlineOfferDocid:5449451329451389756,imageDocid:13092383289600443140,pvt:hg&hl=en&gl=us&udm=28",
+          "price": 159.95,
+          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=catalogid:10750980110927931796,productid:16135089433898111729,headlineOfferDocid:7217698647093127667,imageDocid:15341888695753828085,rds:PC_7468242463406128102|PROD_PC_7468242463406128102,gpcid:8048163164224001403,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSAt8QX3CImmv84W9qqRBMenMXH_7nLINV-B49rDpQ2cgFehuCU4LFqWx_akLNs2AngV9AfU5J1unEwkt8qWwgHo6zY240CDoPFk_lWvn8ZllVFzYQb7D98XA",
-          "rating": null,
-          "reviews": null
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRNGJB7atG9nAb-Qx3Vi_q3_wHmRf1GMdZgy3eGvkv11ntGbv2aVD7ufeBP2P89TG2jobSAy0hUKf9CyNNapzEPWrIGPow4q88DXNWSQY8SxBe9HQnWqgpB",
+          "rating": 4.7,
+          "reviews": 399
+        },
+        {
+          "store": "eBay - golfplusonline",
+          "price": 192.0,
+          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=catalogid:12937379517770070723,productid:4058620163519347395,headlineOfferDocid:7850787600311114620,imageDocid:1552530859170463452,rds:PC_6087696693166138021|PROD_PC_6087696693166138021,gpcid:6087696693166138021,mid:576462581486991983,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTOiuTWeq0cp9s9ATxdh6uAUXSo-vNMuuByXWe2nWkUV7aqECJ_VEFhs3rq0FcA2uDH6Az91h0M-65FEV4Dk2tJuySR0mzSEMsuto4TlZs",
+          "rating": 4.7,
+          "reviews": 158
         },
         {
           "store": "Dallas Golf",
           "price": 215.0,
           "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=productid:15052030393493191086,headlineOfferDocid:15052030393493191086,imageDocid:17307554752258339953,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTTn0Hn277HLSvOoj03tcSdIFnMLemELIOZm7hmsB5FktmhMWA3kxoi0KoZk1X0DrRGAi1e2kRd0bpClCwb29rKmWhrdyhxUZo7Os-S5H-V",
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR8cylePz2-WCneCiSipdD2XoqsqzFfZ8ko9IamFLXWbyol9maFOvSbiT-G60uhkBuzft8BOiHFaK00OWv6lAHjI86bVAOnhEnrCsSNOIsl",
           "rating": null,
           "reviews": null
-        },
-        {
-          "store": "Golf Direct Now",
-          "price": 219.95,
-          "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=catalogid:1641303340926375880,productid:5259402152877749164,headlineOfferDocid:7316446206761271647,imageDocid:18188607637272603519,rds:PC_8431807449216590754|PROD_PC_8431807449216590754,gpcid:8431807449216590754,mid:576462855053617772,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTqgSA7ycVJsQ6b0Gg_zaUk5nVyH4M7iCqaiqDniSyVThrV7ClT6mhlazN1TKXOyDGL003OT_AXhy1fSjzQM0OKqxUOSUeZ6ziVATeA7STmCW5aev8nZT_5Xw",
-          "rating": 4.7,
-          "reviews": 383
         },
         {
           "store": "DiscountGolfWorld.com",
           "price": 229.0,
           "link": "https://www.google.com/search?ibp=oshop&q=Ping Hoofer stand bag&prds=productid:6427750679452713906,headlineOfferDocid:6427750679452713906,imageDocid:16112668519494915719,rds:PC_7468242463406128102|PROD_PC_7468242463406128102,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ_n3qp5qjo8TRgI9O_b6plBsEf67Tex1G4_PkJau9x7OvvRGwLPIO6iJuYyY6RKxsm8S6mg7OypUQImg7iObQjHfQaX9VR7A",
+          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSYdbEmBCsAgm51at6pfvb0fKImAUw-YNEC6cCdiQAeTdcSq42D-XmwRdkTXB1qnvMPdOP8qf94fgjNhafTGlr3Xn0z_PoQE732JkgJLj1d",
           "rating": 4.7,
-          "reviews": 396
+          "reviews": 399
         }
       ],
-      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQEm5y7dmQpJvA7F2T1GPJTmNZTyPUfDY9ErNLeEzDagm4vsYDtO0DQMff0P_Tz3Gl1VMsSBDangGYqfylAtM8cYoTQWoi_xaSubRY13do4WjmQW0GOsEuS",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRIw6L7HR2hn90Y7JKVDCNmgMoihJRAvKT78Cyqu0FrJh7uR0k9-vOgAbL-s-hUqPiTtgOwcXm9YNA9vRt6gfgALDIQI9EWsyLef-tm9WdSk0g3wFxR_40Q",
       "rating": 4.7,
-      "reviews": 890,
+      "reviews": 961,
       "history": [
         {
           "d": "2026-11-23",
@@ -1070,6 +1070,10 @@
         {
           "d": "2026-12-20",
           "p": 109.99
+        },
+        {
+          "d": "2026-12-22",
+          "p": 109.99
         }
       ]
     },
@@ -1079,34 +1083,34 @@
       "name": "FootJoy StaSof Glove",
       "par": 25,
       "summary": "",
-      "updated": "2026-12-20T15:15:52+00:00",
+      "updated": "2026-12-22T16:50:27+00:00",
       "offers": [
-        {
-          "store": "Mercari",
-          "price": 8.62,
-          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=productid:4387010071283190178,headlineOfferDocid:4387010071283190178,imageDocid:2496145344370573667,rds:PC_7381584681780418416|PROD_PC_7381584681780418416,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": false,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQMRSYikT9e2uqSY2cJjFSGxoa5yxEUFji93ClaSk6KYaw0i9uCPd6t3ZSUemjQcJCy8BBC43Z_0atO4C5bkNUEapMWrvVp6sNnTLSDOerQ",
-          "rating": 4.8,
-          "reviews": 1200
-        },
         {
           "store": "The Golf Guys",
           "price": 18.99,
-          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=catalogid:8806436965983431025,productid:6291384293574576920,headlineOfferDocid:5590810608903940861,imageDocid:12261831082463841342,rds:PC_9408551530773713433|PROD_PC_9408551530773713433,gpcid:9408551530773713433,mid:576462913612008565,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=catalogid:17350841858384253941,productid:16846687096583274676,headlineOfferDocid:9047682083830578935,imageDocid:2977132011279197425,rds:PC_9408551530773713433|PROD_PC_9408551530773713433,gpcid:9408551530773713433,mid:576462913612008565,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": true,
-          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSf2G4M80XG7sqyGMUjtq1A6pmexSlACW0ICqPMh0LoQzvva0TxmyRUIYWFyu1C7lIBswIL3q_oKgRlLXZeocvUtcpkQ1C7VxxY62DcyZOxDKTVsPkIEVRkmw",
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTI568oh3sk2m74bo7qR56gCTO-688f8Y9biBjME_N2mlGB8OL4p5UjI9Db_G4zff8piqptO9bhhNsnxSZSaImR2Qu0kfRM2TdrpnzxUaWBiD9TlHBMQR6v",
           "rating": 4.8,
-          "reviews": 347
+          "reviews": 358
+        },
+        {
+          "store": "Golfio",
+          "price": 19.77,
+          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=catalogid:17350841858384253941,productid:16846687096583274676,headlineOfferDocid:14116498726101504621,imageDocid:2977132011279197425,rds:PC_9408551530773713433|PROD_PC_9408551530773713433,gpcid:9408551530773713433,mid:576462913612008565,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": true,
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTI568oh3sk2m74bo7qR56gCTO-688f8Y9biBjME_N2mlGB8OL4p5UjI9Db_G4zff8piqptO9bhhNsnxSZSaImR2Qu0kfRM2TdrpnzxUaWBiD9TlHBMQR6v",
+          "rating": 4.8,
+          "reviews": 358
         },
         {
           "store": "Poshmark",
           "price": 21.0,
-          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=productid:15709224891737861779,headlineOfferDocid:15709224891737861779,imageDocid:4870767835446625458,rds:PC_10049349252332089387|PROD_PC_10049349252332089387,pvt:hg&hl=en&gl=us&udm=28",
+          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=productid:15709224891737861779,headlineOfferDocid:15709224891737861779,imageDocid:4870767835446625458,rds:PC_9408551530773713433|PROD_PC_9408551530773713433,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
           "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRGr82uhNg4LNNeAjR2EKdve-ZQRiBKcM8Vp321--pXawVcWtlPGCJ6sUmfjKaEJ8kswucsO-IsIJ_9fp5sJnHcb2lzRBVwSBc9hsqXp4c",
-          "rating": 4.3,
-          "reviews": 9
+          "rating": 4.8,
+          "reviews": 358
         },
         {
           "store": "FootJoy",
@@ -1118,32 +1122,28 @@
           "reviews": 5
         },
         {
-          "store": "Golf Brothers.eu",
-          "price": 25.62,
-          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=catalogid:18233903406979251919,productid:2006914934761624901,headlineOfferDocid:7154905599655393260,imageDocid:8944244802134507346,rds:PC_7381584681780418416|PROD_PC_7381584681780418416,gpcid:8051981989923029543,mid:576462890276701706,pvt:hg&hl=en&gl=us&udm=28",
+          "store": "eBay - freelollipopcom",
+          "price": 23.75,
+          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=productid:11438956177231435485,headlineOfferDocid:11438956177231435485,imageDocid:16484217130218919837,pvt:hg&hl=en&gl=us&udm=28",
           "free_shipping": false,
-          "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSxS_lHseCpd9QG1c28uaJPf3t1LtAlXlgEzgK6uaEbm3wgPCZthRzLVn8B2CHSvFN0bWiDHvNzzfi0R8EQuhp_gLX51Dmx7YE3GAMa2yMJwt-Ch2_AZ1El",
-          "rating": 4.8,
-          "reviews": 1200
+          "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSxrzMe37JJjshnU8nBcw8yNsM-iFvnkhQkUo8ZrHvWXAl5tCUkfRgSSXPt0-GAJzKSfJythm4FAxUi9p9iVVROCT3RSKhCWkA06Zi1XNXCQ5TGscGOTXmIcg",
+          "rating": null,
+          "reviews": null
         },
         {
-          "store": "Worldwide Golf Shops",
-          "price": 28.95,
-          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=catalogid:1946184530131083910,productid:272580655407610657,headlineOfferDocid:10548811585271833212,imageDocid:10577067040605967475,rds:PC_12910671095470642932|PROD_PC_12910671095470642932,gpcid:12910671095470642932,mid:576462897995364647,pvt:hg&hl=en&gl=us&udm=28",
-          "free_shipping": true,
-          "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS4PLXv54FvYpzJY6qiVczMYW0jUF--kibMFpnCygBqR10VhcCxXaxPFD893zQv0BqPUqE3Ud2wexa-TZ10vGBYW9Mh7rSPYg",
+          "store": "Academy Sports + Outdoors",
+          "price": 28.99,
+          "link": "https://www.google.com/search?ibp=oshop&q=FootJoy StaSof golf glove&prds=catalogid:3019243982327252192,productid:12151273772381805479,headlineOfferDocid:11335581346043519091,imageDocid:13045697982807150896,rds:PC_1342553788680735514|PROD_PC_1342553788680735514,gpcid:1342553788680735514,mid:576462916258302942,pvt:hg&hl=en&gl=us&udm=28",
+          "free_shipping": false,
+          "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSC24qck2djrPcqsPzapq3XarMGXjoILPX8u0tLhNS8eCVewQEr6nIxgrqDSdh4JqCm-N-VgAgUp68ZqE_zPHvdtrJFgvDWFbz6GDz3jI2p3W79Btq_3HDK",
           "rating": 4.7,
-          "reviews": 991
+          "reviews": 439
         }
       ],
-      "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQMRSYikT9e2uqSY2cJjFSGxoa5yxEUFji93ClaSk6KYaw0i9uCPd6t3ZSUemjQcJCy8BBC43Z_0atO4C5bkNUEapMWrvVp6sNnTLSDOerQ",
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTI568oh3sk2m74bo7qR56gCTO-688f8Y9biBjME_N2mlGB8OL4p5UjI9Db_G4zff8piqptO9bhhNsnxSZSaImR2Qu0kfRM2TdrpnzxUaWBiD9TlHBMQR6v",
       "rating": 4.8,
-      "reviews": 3752,
+      "reviews": 1518,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 14.95
-        },
         {
           "d": "2026-11-24",
           "p": 8.62
@@ -1199,6 +1199,10 @@
         {
           "d": "2026-12-20",
           "p": 8.62
+        },
+        {
+          "d": "2026-12-22",
+          "p": 18.99
         }
       ]
     },
@@ -1269,10 +1273,6 @@
       "rating": 4.7,
       "reviews": 2021,
       "history": [
-        {
-          "d": "2026-11-22",
-          "p": 400.0
-        },
         {
           "d": "2026-11-24",
           "p": 649.99
